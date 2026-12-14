@@ -2,7 +2,7 @@
 name: order-lookup
 description: "Find and handle Magento 2 orders with Store Assistant. Use when the person asks about an order by number, a customer's orders, orders in a status or date range, why orders failed, or wants to invoice, ship, cancel, refund or comment on an order."
 argument-hint: "[order number, customer email or status]"
-version: 1.0.1
+version: 1.0.2
 ---
 
 # Look up and handle an order
