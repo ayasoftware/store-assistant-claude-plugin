@@ -2,7 +2,7 @@
 name: sales-report
 description: "Report on a Magento 2 store's sales with Store Assistant. Use when the person asks how the store is selling, for revenue or order counts over a period, bestsellers, sales by category, abandoned carts, top customers, coupon performance, new versus returning customers, or Google Analytics 4 conversion and traffic reports."
 argument-hint: "[period or question, e.g. 'last 30 days by week']"
-version: 1.0.2
+version: 1.0.0
 ---
 
 # Report on store sales

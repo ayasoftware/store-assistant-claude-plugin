@@ -2,7 +2,7 @@
 name: seo-audit
 description: "Audit and fix SEO metadata in a Magento 2 store with Store Assistant. Use when the person asks to audit a product's or category's SEO, find products or categories with missing meta titles or descriptions, or write and save meta titles, meta descriptions or URL keys."
 argument-hint: "[SKU, category, or 'whole catalog']"
-version: 1.0.2
+version: 1.0.0
 ---
 
 # Audit and fix SEO metadata

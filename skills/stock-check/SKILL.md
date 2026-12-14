@@ -2,7 +2,7 @@
 name: stock-check
 description: "Check and update stock in a Magento 2 store with Store Assistant. Use when the person asks which products are running low, the stock level of a SKU, or wants to change stock quantities or in-stock status for one or several SKUs."
 argument-hint: "[SKU, or a threshold like 'below 5']"
-version: 1.0.2
+version: 1.0.0
 ---
 
 # Check and update stock

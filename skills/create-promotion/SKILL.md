@@ -2,7 +2,7 @@
 name: create-promotion
 description: "Create and manage discounts in a Magento 2 store with Store Assistant. Use when the person wants to create a cart price rule or sale, generate coupon codes, change or disable a promotion, or see existing rules and coupons."
 argument-hint: "[e.g. '15% off, Spring Sale, 20 coupons']"
-version: 1.0.2
+version: 1.0.0
 ---
 
 # Create and manage a promotion
