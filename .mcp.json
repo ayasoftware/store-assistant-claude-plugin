@@ -1,0 +1,6 @@
+{
+  "store-assistant": {
+    "type": "http",
+    "url": "https://www.ayasoftware.com/mcp"
+  }
+}
