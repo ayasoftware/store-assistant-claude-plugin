@@ -6,11 +6,11 @@ The plugin bundles the Store Assistant connector (`https://www.ayasoftware.com/m
 
 | Skill | Use it to |
 | --- | --- |
-| `/store-assistant:sales-report` | Revenue and orders over a period, bestsellers, sales by category, abandoned carts, top customers, coupon performance and optional Google Analytics 4 reports |
-| `/store-assistant:order-lookup` | Find orders by number, customer or status, see why orders failed, and invoice, ship, cancel, refund or comment on an order |
-| `/store-assistant:stock-check` | See which products are running low and update stock for one SKU or many |
-| `/store-assistant:seo-audit` | Audit meta titles, meta descriptions and URL keys, then write and save the missing ones |
-| `/store-assistant:create-promotion` | Create cart price rules, generate coupon codes and change existing promotions |
+| `/magento-store-assistant:sales-report` | Revenue and orders over a period, bestsellers, sales by category, abandoned carts, top customers, coupon performance and optional Google Analytics 4 reports |
+| `/magento-store-assistant:order-lookup` | Find orders by number, customer or status, see why orders failed, and invoice, ship, cancel, refund or comment on an order |
+| `/magento-store-assistant:stock-check` | See which products are running low and update stock for one SKU or many |
+| `/magento-store-assistant:seo-audit` | Audit meta titles, meta descriptions and URL keys, then write and save the missing ones |
+| `/magento-store-assistant:create-promotion` | Create cart price rules, generate coupon codes and change existing promotions |
 
 Claude also uses the skills on its own when you ask about your store. The connector has more tools than the
 skills cover, such as products, customers, CMS pages and blocks, product reviews, cache and indexers.

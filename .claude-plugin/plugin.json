@@ -1,5 +1,5 @@
 {
-  "name": "store-assistant",
+  "name": "magento-store-assistant",
   "displayName": "Store Assistant for Magento 2",
   "version": "1.0.0",
   "description": "Manage your Magento 2 store from Claude: sales reports, orders, stock, promotions and SEO. Requires an Ayasoftware account and a Magento 2.4 store you connect in the Ayasoftware dashboard.",
